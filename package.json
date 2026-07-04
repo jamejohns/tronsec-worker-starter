@@ -1,0 +1,16 @@
+{
+  "name": "tronsec-worker-starter",
+  "version": "1.0.0",
+  "private": false,
+  "description": "Cloudflare Worker starter — proxy TronGrid, TronScan, and optional APIs without exposing keys in the browser",
+  "type": "module",
+  "scripts": {
+    "dev": "wrangler dev",
+    "deploy": "wrangler deploy"
+  },
+  "keywords": ["tron", "cloudflare-workers", "api-proxy", "tronsec"],
+  "license": "MIT",
+  "devDependencies": {
+    "wrangler": "^3.114.0"
+  }
+}

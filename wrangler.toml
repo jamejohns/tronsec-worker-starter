@@ -1,0 +1,14 @@
+name = "tronsec-worker-starter"
+main = "src/index.js"
+compatibility_date = "2024-06-01"
+
+# Comma-separated browser origins, or leave empty for *.
+# Example: ALLOWED_ORIGINS = "https://your-app.example,http://127.0.0.1:5500"
+[vars]
+ALLOWED_ORIGINS = ""
+
+# Secrets (never commit real values):
+#   wrangler secret put TRONGRID_API_KEY
+#   wrangler secret put TRONSCAN_API_KEY
+#   wrangler secret put VIRUSTOTAL_API_KEY
+#   wrangler secret put COINMARKETCAP_API_KEY
